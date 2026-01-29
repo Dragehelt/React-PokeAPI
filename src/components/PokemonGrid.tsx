@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { PokemonList } from "../types/types";
+import type { PokemonList } from "../types/types";
 import PokemonCard from "./PokemonCard";
 import { usePokemons } from "../hooks/usePokemons";
 

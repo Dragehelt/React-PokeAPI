@@ -1,3 +1,6 @@
+// UNIT TESING
+
+
 import { expect, test } from "vitest";
 import { validateLength, validateSearchTerm } from "../../src/utils/validators";
 
@@ -14,7 +17,7 @@ test("validateLength for letters 2 characters or shorter should return false", (
 });
 
 test("validateSearchTerm for string with only letters should return true", () => {
-  expect(validateSearchTerm("abc")).toBe(true);
+  expect(validateSearchTerm("abcd")).toBe(true);
 });
 
 test("validateSearchTerm for string with only numbers should return true", () => {
